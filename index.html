@@ -10,17 +10,28 @@
   <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="site-name" href="#top">Shangyi Luo</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#service-education">Service &amp; Education</a>
-        <a href="#projects">Projects</a>
-      </nav>
-    </div>
-  </header>
+  <nav class="section-rail" aria-label="Page sections">
+    <a class="rail-item is-active" href="#top" data-section="top">
+      <span class="rail-tick"></span>
+      <span class="rail-label">About</span>
+    </a>
+    <a class="rail-item" href="#experience" data-section="experience">
+      <span class="rail-tick"></span>
+      <span class="rail-label">Experience</span>
+    </a>
+    <a class="rail-item" href="#publications" data-section="publications">
+      <span class="rail-tick"></span>
+      <span class="rail-label">Publications</span>
+    </a>
+    <a class="rail-item" href="#service-education" data-section="service-education">
+      <span class="rail-tick"></span>
+      <span class="rail-label">Service &amp; Education</span>
+    </a>
+    <a class="rail-item" href="#projects" data-section="projects">
+      <span class="rail-tick"></span>
+      <span class="rail-label">Projects</span>
+    </a>
+  </nav>
 
   <main id="top" class="container">
     <!-- Hero -->
@@ -35,7 +46,7 @@
             Hi there! I lead humanoid locomotion and whole-body control at <strong>AutoLife Robotics</strong>, building reinforcement learning, perceptive locomotion, motion retargeting, system identification, and Sim2Real deployment pipelines for bipedal humanoid robots.
           </p>
           <p>
-            I am completing my Master of Computing at the <strong>National University of Singapore (NUS)</strong> after receiving my B.E. in Automation from <strong>Harbin Institute of Technology, Shenzhen</strong>. Previously, I worked as a Research Intern at Tsinghua SIGS (advised by <a href="https://www.sigs.tsinghua.edu.cn/wxq/list.htm" target="_blank" rel="noopener">Prof. Xueqian Wang</a>) and as an ML Engineer Intern at <strong>Bambu Lab</strong>.
+            I am completing my Master of Computing at the National University of Singapore (NUS) after receiving my B.E. in Automation from Harbin Institute of Technology, Shenzhen. Previously, I worked as a Research Intern at Tsinghua SIGS (advised by <a class="subtle-link" href="https://www.sigs.tsinghua.edu.cn/wxq/list.htm" target="_blank" rel="noopener">Prof. Xueqian Wang</a>) and as an ML Engineer Intern at Bambu Lab.
           </p>
           <p>
             My research has been published in <em>IEEE Robotics and Automation Letters (RA-L)</em>, and I serve as a peer reviewer for <em>IEEE T-ASE</em> and <em>IEEE ICRA</em>. Outside robotics, I enjoy playing guitar and table tennis. Always happy to connect with peers working on humanoid control, RL, and physical AI.
@@ -44,11 +55,11 @@
 
         <div class="action-row">
           <a class="btn primary" href="data/CV_ShangyiLuo.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a>
-          <a class="btn" href="mailto:lsylsy030516@gmail.com">Email</a>
           <a class="btn" href="https://github.com/lsylsy0516" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/shangyi-luo/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:lsylsy030516@gmail.com">Email</a>
           <button type="button" class="btn" id="wechat-btn">WeChat</button>
-          <!-- Uncomment and add your profile URLs when ready:
-          <a class="btn" href="https://www.linkedin.com/in/YOUR_ID" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- Uncomment and add your Google Scholar URL when ready:
           <a class="btn" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a>
           -->
         </div>
@@ -64,10 +75,10 @@
       <div class="interest-row">
         <span class="interest-label">Interests</span>
         <div class="interest-tags">
-          <span class="interest-tag">Humanoid Locomotion &amp; Whole-Body Control</span>
-          <span class="interest-tag">RL &amp; Imitation Learning</span>
-          <span class="interest-tag">Sim2Real &amp; System Identification</span>
-          <span class="interest-tag">Embodied Navigation</span>
+          <span class="interest-tag">🦿 Humanoid Locomotion &amp; Whole-Body Control</span>
+          <span class="interest-tag">🧠 RL &amp; Imitation Learning</span>
+          <span class="interest-tag">⚙️ Sim2Real &amp; System Identification</span>
+          <span class="interest-tag">🧭 Embodied Navigation</span>
         </div>
       </div>
     </section>
@@ -139,7 +150,6 @@
     <section id="publications" class="section">
       <div class="section-head">
         <h2>Publications</h2>
-        <span class="section-sub">Hover preview where GIF is available</span>
       </div>
       <div class="media-list">
         <article class="media-card has-gif">
@@ -288,12 +298,41 @@
       const btn = document.getElementById('wechat-btn');
       const modal = document.getElementById('wechat-modal');
       const closeBtn = document.getElementById('wechat-close');
-      if (!btn || !modal) return;
-      btn.addEventListener('click', () => modal.showModal());
-      closeBtn.addEventListener('click', () => modal.close());
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) modal.close();
-      });
+      if (btn && modal && closeBtn) {
+        btn.addEventListener('click', () => modal.showModal());
+        closeBtn.addEventListener('click', () => modal.close());
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.close();
+        });
+      }
+
+      const railItems = Array.from(document.querySelectorAll('.rail-item'));
+      const sections = railItems
+        .map((item) => ({ item, el: document.getElementById(item.dataset.section) }))
+        .filter((s) => s.el);
+
+      if (sections.length) {
+        const updateActive = () => {
+          const scrollY = window.scrollY;
+          const nearBottom = window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40;
+          let activeId = sections[0].el.id;
+          if (nearBottom) {
+            activeId = sections[sections.length - 1].el.id;
+          } else {
+            const offset = 160;
+            for (const { el } of sections) {
+              if (el.getBoundingClientRect().top <= offset) {
+                activeId = el.id;
+              }
+            }
+          }
+          for (const { item, el } of sections) {
+            item.classList.toggle('is-active', el.id === activeId);
+          }
+        };
+        window.addEventListener('scroll', updateActive, { passive: true });
+        updateActive();
+      }
     })();
   </script>
 </body>
