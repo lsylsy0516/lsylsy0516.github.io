@@ -1,661 +1,300 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Shangyi Luo</title>
-  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shangyi Luo · Humanoid Control &amp; RL</title>
   <meta name="author" content="Shangyi Luo">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-
-	<link rel="icon" href="icon.png">
+  <meta name="description" content="Shangyi Luo — Humanoid Control Lead at AutoLife Robotics. Reinforcement learning, perceptive locomotion, whole-body control, and Sim2Real.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="stylesheet.css">
 </head>
-
-
-
 <body>
-  <table style="width:900px;max-width:900px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        
-        <!-- ======= About Section ======= -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <p style="margin:20px 0 -5px 0px;text-align:center">
-              <name>Shangyi Luo <ch_name>罗尚毅</ch_name> </name>
-              <br>
-              <!-- <a class="clickable-text" onclick="pronounce()">Click to pronounce</a>
-              <audio id="pronunciation">
-                <source src="data/pronounce.m4a" type="audio/mpeg">
-              </audio>
-              <script>
-                function pronounce() {
-                  var audio = document.getElementById("pronunciation");
-                  audio.play();
-                }
-              </script> -->
-              <br>
-              <strong>Email</strong>: 210320414@stu.hit.edu.cn
-              <!-- &nbsp  <strong>Office</strong>: COM3-02-21 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="site-name" href="#top">Shangyi Luo</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#service-education">Service &amp; Education</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <h1>Shangyi Luo <span class="cn-name">罗尚毅</span></h1>
+        <div class="hero-role">Humanoid Control Lead · AutoLife Robotics</div>
+        <div class="hero-meta">Guangzhou, China / Singapore · lsylsy030516@gmail.com</div>
+
+        <div class="hero-bio">
+          <p>
+            Hi there! I lead humanoid locomotion and whole-body control at <strong>AutoLife Robotics</strong>, building reinforcement learning, perceptive locomotion, motion retargeting, system identification, and Sim2Real deployment pipelines for bipedal humanoid robots.
+          </p>
+          <p>
+            I am completing my Master of Computing at the <strong>National University of Singapore (NUS)</strong> after receiving my B.E. in Automation from <strong>Harbin Institute of Technology, Shenzhen</strong>. Previously, I worked as a Research Intern at Tsinghua SIGS (advised by <a href="https://www.sigs.tsinghua.edu.cn/wxq/list.htm" target="_blank" rel="noopener">Prof. Xueqian Wang</a>) and as an ML Engineer Intern at <strong>Bambu Lab</strong>.
+          </p>
+          <p>
+            My research has been published in <em>IEEE Robotics and Automation Letters (RA-L)</em>, and I serve as a peer reviewer for <em>IEEE T-ASE</em> and <em>IEEE ICRA</em>. Outside robotics, I enjoy playing guitar and table tennis. Always happy to connect with peers working on humanoid control, RL, and physical AI.
+          </p>
+        </div>
+
+        <div class="action-row">
+          <a class="btn primary" href="data/CV_ShangyiLuo.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a>
+          <a class="btn" href="mailto:lsylsy030516@gmail.com">Email</a>
+          <a class="btn" href="https://github.com/lsylsy0516" target="_blank" rel="noopener">GitHub</a>
+          <button type="button" class="btn" id="wechat-btn">WeChat</button>
+          <!-- Uncomment and add your profile URLs when ready:
+          <a class="btn" href="https://www.linkedin.com/in/YOUR_ID" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a>
+          -->
+        </div>
+      </div>
+
+      <div class="portrait-frame">
+        <img src="images/lsy.jpg" alt="Portrait of Shangyi Luo">
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="section section-compact">
+      <div class="interest-row">
+        <span class="interest-label">Interests</span>
+        <div class="interest-tags">
+          <span class="interest-tag">Humanoid Locomotion &amp; Whole-Body Control</span>
+          <span class="interest-tag">RL &amp; Imitation Learning</span>
+          <span class="interest-tag">Sim2Real &amp; System Identification</span>
+          <span class="interest-tag">Embodied Navigation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2>Experience</h2>
+      </div>
+      <div class="exp-list">
+        <article class="exp-card">
+          <div class="exp-header">
+            <h3 class="exp-org">AutoLife Robotics</h3>
+            <span class="exp-loc">Guangzhou, China / Singapore</span>
+          </div>
+          <div class="role-rows">
+            <div class="role-row">
+              <span class="role-title">Humanoid Control Lead</span>
+              <span class="role-date">Oct 2026 – Present</span>
+            </div>
+            <div class="role-row">
+              <span class="role-title">Robotics Control &amp; RL Intern</span>
+              <span class="role-date">Feb 2026 – Sep 2026</span>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Leading bipedal locomotion and whole-body control—spanning depth-based perceptive RL (MuJoCo / MJWarp), human-to-humanoid motion retargeting, imitation learning (AMP / Mimic), and multi-policy runtime switching.</li>
+            <li>Built actuator bench system identification, closed-loop ankle validation, and a scripted Linux CAD-to-URDF/MJCF workflow to speed up new humanoid bring-up.</li>
+            <li>Owning the control roadmap, model versioning, ONNX Sim2Real checks, and building the locomotion team.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <h3 class="exp-org">Center for Artificial Intelligence and Robotics, Tsinghua SIGS</h3>
+            <span class="exp-loc">Shenzhen, China</span>
+          </div>
+          <div class="role-rows">
+            <div class="role-row">
+              <span class="role-title">Research Intern (Advised by Prof. Xueqian Wang)</span>
+              <span class="role-date">Oct 2023 – Jun 2025</span>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Led <strong>GSON</strong> (IEEE RA-L 2025), combining RGB–LiDAR tracking with zero-shot LMM prompting for group-aware social navigation.</li>
+            <li>Co-developed <strong>CausalNav</strong> (IEEE RA-L 2026), a hierarchical LLM scene-graph framework with retrieval-augmented updates for outdoor dynamic navigation.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-header">
+            <h3 class="exp-org">Bambu Lab</h3>
+            <span class="exp-loc">Shenzhen, China</span>
+          </div>
+          <div class="role-rows">
+            <div class="role-row">
+              <span class="role-title">Machine Learning Engineer Intern</span>
+              <span class="role-date">Jul 2024 – Oct 2024</span>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Built a Blender synthetic data pipeline for industrial scenes and fine-tuned YOLO / YOLO-World detectors with few-shot transfer learning.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <span class="section-sub">Hover preview where GIF is available</span>
+      </div>
+      <div class="media-list">
+        <article class="media-card has-gif">
+          <div class="media-thumb">
+            <img class="static-img" src="images/gson.jpg" alt="GSON framework preview">
+            <img class="hover-gif" src="images/gson.gif" alt="GSON animated demo" loading="lazy">
+            <span class="gif-hint">GIF</span>
+          </div>
+          <div>
+            <h3 class="pub-title">GSON: A Group-based Social Navigation Framework with Large Multimodal Model</h3>
+            <p class="pub-authors">
+              <strong>Shangyi Luo</strong>, Ji Zhu, Peng Sun, Yuhong Deng, Cunjun Yu, Anxing Xiao, Xueqian Wang
             </p>
-            
-            
-            
-            <td style="padding:2%;width:30%;max-width:33%">
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/lsy.jpg" class="hoverZoomLink">
-            </td>
-            <td style="padding:2.5%;width:67%;vertical-align:middle">
-              <p>
-                Hi there! I’m a soon-to-be Master’s student in Computing (General Track) at the National University of Singapore (NUS), starting this fall. I recently completed my undergraduate studies in Automation at Harbin Institute of Technology, Shenzhen.
-                </p>
-                <p >
-                Previously, I worked as a research intern at the Tsinghua Shenzhen International Graduate School, advised by <a href='https://www.sigs.tsinghua.edu.cn/wxq/list.htm'>Prof. Xueqian Wang </a>. My research interests lie in robotics, computer vision, and embodied intelligence.
-              </p>
-              <p>
-                In my free time, I like playing guitar 🎸 and table tennis 🏓. I'm also open to collaborating on robotics-related projects. If you're a researcher looking for a partner, feel free to reach out to me! 👋
-              </p>
-              <p style="text-align:center">
-                <a href="data/CV_ShangyiLuo.pdf">CV</a> &nbsp/&nbsp
-                <!-- <a href="https://scholar.google.com/citations?user=qrgIuiEAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp -->
-                <a href="https://github.com/lsylsy0516">Github</a> &nbsp/&nbsp
-                <!-- <a href="https://twitter.com/anxingxiao">Twitter</a> &nbsp/&nbsp -->
-                <a href="https://bigfive-test.com/zh-cn/result/6720a5b710fb431a84c624fe">Personality</a>
-              </p>
-            </td>
-          </tr>
-        </tbody></table>
-
-        <hr class="hr-edge-weak">
-
-        <!-- ======= Reseach Intro Section ======= -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
-
-              <p style="margin:15px 0 -5px 0px;">
-                My research interests focus on perception and planning for unmanned vehicle navigation. I aim to enhance the ability of robots to infer environmental information and navigate effectively in complex human-centered environments. Ultimately, my goal is to contribute to the development of mobile robots that can adapt to various open-world scenarios.Recently, I have studied how to integrate vision-language models into classical navigation systems to achieve socially aware navigation.              </tr>
-        </tbody></table>
-
-        <!-- ======= Reseach Items Section ======= -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-					
-
-          <tr onmouseout="GuideDog2_stop()" onmouseover="GuideDog2_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/gson.jpg' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/gson.jpg' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/gson.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function GuideDog2_start() {
-                  document.getElementById('images/gson.jpg').style.opacity = "0";
-                }
-
-                function GuideDog2_stop() {
-                  document.getElementById('images/gson.jpg').style.opacity = "1";
-                }
-                GuideDog2_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2409.18084" >
-                <papertitle>GSON: A Group-based Social Navigation Framework with Large Multimodal Model</papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size:15px">
-                <strong>Shangyi Luo</strong>, Ji Zhu, Peng Sun, Yuhong Deng, Cunjun Yu, Anxing Xiao, Xueqian Wang
-              </p>
-              <!-- <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >In submission </em></p> -->
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >In submission</em></p>
-              <a href="https://arxiv.org/abs/2409.18084">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=mqkMAY0yAAk">Video</a>
-              <p></p>
-              <p style="margin:5px 0 5px 0px;">
-              In this paper, we present a group-based social navigation framework GSON to enable mobile robots to perceive and exploit the social group of their surroundings by leveling the visual reasoning capability of the Large Multimodal Model (LMM). 
-              </p>
-            </td>
-          </tr>
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-					
-
-          <tr onmouseout="GuideDog2_stop()" onmouseover="GuideDog2_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/rag.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/rag.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/gson.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function GuideDog2_start() {
-                  document.getElementById('images/gson.jpg').style.opacity = "0";
-                }
-
-                function GuideDog2_stop() {
-                  document.getElementById('images/gson.jpg').style.opacity = "1";
-                }
-                GuideDog2_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a >
-                <papertitle>Retrieval-Augmented Semantic Mapping for Outdoor Embodied Navigation (Ongoing)</papertitle>
-              </a>
-              <!--  
-              <p style="margin:5px 0 5px 0px;font-size:15px">
-                <strong>Shangyi Luo</strong>, Ji Zhu, Peng Sun, Yuhong Deng, Cunjun Yu, Anxing Xiao, Xueqian Wang
-              </p>
-
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >In submission to RA-L</em></p>
-              <a href="https://arxiv.org/abs/2409.18084">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=S_o-hvIBg5M">Video</a>
-              -->
-              <p></p>
-              <p style="margin:5px 0 5px 0px;">
-              In this work, we aim to develop a retrieval-augmented grounding framework that addresses semantic consistency challenges in large-scale outdoor environments to enables open-vocabulary semantic mapping and context-aware path planning, significantly enhancing RAG's adaptability in complex outdoor scenarios. 
-              </p>
-            </td>
-          </tr>
-
-        
-          <!-- <tr onmouseout="PUTN_stop()" onmouseover="PUTN_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/PUTN.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/PUTN.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/PUTN.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function PUTN_start() {
-                  document.getElementById('images/PUTN.png').style.opacity = "0";
-                }
-                function PUTN_stop() {
-                  document.getElementById('images/PUTN.png').style.opacity = "1";
-                }
-                PUTN_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2203.04541">
-                <papertitle>PUTN: A Plane-fitting based Uneven Terrain Navigation Framework</papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size:15px">
-                Zhuozhu Jian, Zihong Lu, Xiao Zhou, Bin Lan, <strong>Anxing Xiao</strong>*, Xueqian Wang*, Bin Liang
-              </p>
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >IROS</em>, 2022</p>
-              <a href="https://arxiv.org/abs/2203.04541">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=3ZK-Ut29hLI">Video</a>
-              <p></p>
-
-            </td>
-          </tr>
-
-          <tr onmouseout="TrolleyCollection_stop()" onmouseover="TrolleyCollection_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/TrolleyCollection.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/TrolleyCollection.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/TrolleyCollection.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function TrolleyCollection_start() {
-                  document.getElementById('images/TrolleyCollection.png').style.opacity = "0";
-                }
-                function TrolleyCollection_stop() {
-                  document.getElementById('images/TrolleyCollection.png').style.opacity = "1";
-                }
-                TrolleyCollection_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://ieeexplore.ieee.org/abstract/document/9812455">
-                <papertitle>Robotic Autonomous Trolley Collection with Progressive Perception and Nonlinear Model Predictive Control</papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size: 15px">
-                <strong>Anxing Xiao</strong>*, Hao Luan*, Ziqi Zhao*, Yue Hong, Jieting Zhao, Jiankun Wang, <br>Max Q-H Meng
-              </p>
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >ICRA</em>, 2022</p>
-              <a href="https://arxiv.org/abs/2110.06648">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=6SwjgGvRtno">Video</a>
-              <p></p>
-       
-            </td>
-          </tr>
-    
-          <tr onmouseout="OptiJump_stop()" onmouseover="OptiJump_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/OptiJump.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/OptiJump.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/OptiJump.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function OptiJump_start() {
-                  document.getElementById('images/OptiJump.png').style.opacity = "0";
-                }
-                function OptiJump_stop() {
-                  document.getElementById('images/OptiJump.png').style.opacity = "1";
-                }
-                OptiJump_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://ieeexplore.ieee.org/abstract/document/9551524">
-                <papertitle>Autonomous Navigation with Optimized Jumping through Constrained Obstacles on Quadrupeds
-                </papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size: 15px">
-                Scott Gilroy, Derek Lau, Lizhi Yang, Ed Izaguirre, Kristen Biermayer, <strong>Anxing Xiao</strong>, Mengti Sun, Ayush Agrawal, Jun Zeng, Zhongyu Li, Koushil Sreenath
-              </p>
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em>International Conference on Automation Science and Engineering (CASE)</em>, 2021</p>
-              <a href="https://arxiv.org/abs/2107.00773">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=5pzJ8U7YyGc">Video</a>
-              <p></p>
-
-            </td>
-          </tr>
-
-          <tr onmouseout="GuideDog1_stop()" onmouseover="GuideDog1_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/GuideDog1.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/GuideDog1.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/GuideDog1.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function GuideDog1_start() {
-                  document.getElementById('images/GuideDog1.png').style.opacity = "0";
-                }
-                function GuideDog1_stop() {
-                  document.getElementById('images/GuideDog1.png').style.opacity = "1";
-                }
-                GuideDog1_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://ieeexplore.ieee.org/abstract/document/9561786">
-                <papertitle>Robotic Guide Dog: Leading a Human with Leash-Guided Hybrid Physical Interactions</papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size: 15px">
-                <strong>Anxing Xiao</strong>*, Wenzhe Tong*, Lizhi Yang*, Jun Zeng, Zhongyu Li and Koushil Sreenath
-              </p>
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >ICRA</em>, 2021, <em style="color:rgb(255, 106, 0);font-weight: 700;">Best Paper Award Finalist for Service Robotics.</em></p>
-              
-              <a href="https://arxiv.org/abs/2103.14300">arXiv</a>
-              /
-              <a href="https://www.youtube.com/watch?v=FySXRzmji8Y&t=11s">Video</a>
-              <p style="margin:5px 0 5px 0px;">
-                Media:
-                <a href="https://www.newscientist.com/article/2273390-robot-guide-dog-could-help-people-who-are-blind-navigate/">New Scientist</a> 
-                / <a href="https://www.dailymail.co.uk/sciencetech/article-9441691/Robots-Scientists-develop-four-legged-guide-dog-bot-lead-blind-people-obstacles.html">Daily Mail</a> 
-                / <a href="https://theindependent.sg/robotic-dog-to-guide-the-blind-and-visually-impaired/">The Independent</a> 
-                / <a href="https://techxplore.com/news/2021-04-laser-equipped-robotic-dog-people.html">Tech Xplore</a> 
-                / <a href="https://www.dailycal.org/2021/04/12/uc-berkeley-researchers-create-robotic-guide-dog-for-visually-impaired-people/">Daily Californian</a> </p>
-     
-            </td>
-          </tr> -->
-    
-          <!-- <tr onmouseout="Tracking_stop()" onmouseover="Tracking_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/Tracking.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/Tracking.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/Tracking.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function Tracking_start() {
-                  document.getElementById('images/Tracking.png').style.opacity = "0";
-                }
-                function Tracking_stop() {
-                  document.getElementById('images/Tracking.png').style.opacity = "1";
-                }
-                Tracking_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://ieeexplore.ieee.org/document/9159003">
-                <papertitle>Amphibious Robot’s Trajectory Tracking with DNN-Based Nonlinear Model Predictive Control
-                </papertitle>
-              </a>
-
-              <p style="margin:5px 0 5px 0px;font-size: 15px">
-                Yaqi Wu*, <strong>Anxing Xiao</strong>*, Haoyao Chen, Shiwu Zhang and Yunhui Liu
-              </p>
-              <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >International Conference on Advanced Intelligent Mechatronics (AIM)</em>, 2020</p>
-              <a href="https://ieeexplore.ieee.org/document/9159003">arXiv</a>
-              <p></p>
-        
-            </td>
-          </tr> -->
-
-
-
-        </tbody></table>
-        
-        <br>
-
-        <hr class="hr-edge-weak">
-        <!-- ======= Course Projects Items Section ======= -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <br>
-          <heading style="padding:20px ;">Projects</heading>
-          <br>
-          <br>
-
-          <tr onmouseout="sonarmcl_stop()" onmouseover="sonarmcl_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/cadc.jpg' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/cadc.jpg' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/cadc.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function sonarmcl_start() {
-                  document.getElementById('images/cadc.jpg').style.opacity = "0";
-                }
-
-                function sonarmcl_stop() {
-                  document.getElementById('images/cadc.jpg').style.opacity = "1";
-                }
-                sonarmcl_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-                <papertitle> CADC Drone Power System and Payload Design
-                </papertitle>
-              <p style="margin:5px 0 5px 0px;font-size:15px">
-                <em>China University Aircraft Design Competition</em>
-              </p>
-              <!-- <p style="margin:5px 0 5px 0px;font-size: 16px;"><em >In submission </em></p> -->
-              <p style="margin:10px 0 5px 0px;font-size: 15px;">
-                Designed an effective payload bay for the safe and accurate transportation and release of specified payloads.Conducted iterative flight tests to collect performance data, refining design, and control strategies to improve drone reliability and stability
-              </p>
-
-            </td>
-          </tr>
-    
-          <tr onmouseout="reachavoid_stop()" onmouseover="reachavoid_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/robomaster.jpg' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/robomaster.jpg' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/robomaster.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function reachavoid_start() {
-                  document.getElementById('images/robomaster.jpg').style.opacity = "0";
-                }
-                function reachavoid_stop() {
-                  document.getElementById('images/robomaster.jpg').style.opacity = "1";
-                }
-                reachavoid_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-                <papertitle> RoboMaster Infantry Robot Design and Optimization</papertitle>
-
-              <p style="margin:5px 0 5px 0px;font-size:15px">
-                <em>RoboMaster Competition 2022 and 2023</em>
-                
-                <p style="margin:10px 0 5px 0px;font-size: 15px;">
-                  Focused on modular design, including gimbal, chassis, firing module, and wheel assembly, with an emphasis on weight reduction and cost control.
-                  Leveraged previous designs to upgrade a high-performance infantry robot with excellent firing, movement, and collision resistance capabilities.
-                  Lead team members in overcoming technical challenges and accelerating the development of competitive, high-performance robots.                  
-                </p>
-
-
-
-            </td>
-          </tr>
-
-          <tr onmouseout="scanner_stop()" onmouseover="scanner_start()" >
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <div class="one">
-    
-                <div class="two" id='images/shutu.png' style="width:100%; height:100%; max-width:100%">
-                    <img src='images/shutu.png' style="width:100%; height:100%; max-width:100%">
-                </div>
-                
-                <img src='images/shutu.gif' style="width:100%; height:100%; max-width:100%">
-                
-              </div>
-              <script type="text/javascript">
-                function scanner_start() {
-                  document.getElementById('images/shutu.png').style.opacity = "0";
-                }
-                function scanner_stop() {
-                  document.getElementById('images/shutu.png').style.opacity = "1";
-                }
-                scanner_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-                <papertitle>Autonomous Object Detection and Trajectory Tracking System</papertitle>
-
-              <p style="margin:5px 0 5px 0px;font-size: 15px">
-                <em>HIT Auto2023 Digital Image Processing Design</em>
-              
-              <p style="margin:10px 0 5px 0px;font-size: 15px;">
-                Implemented object detection using color segmentation and adaptive template matching to identify targets, developed trajectory tracking through velocity control based on object positions, and applied path planning algorithms to assign tasks and optimize movement for seamless coordination between detection, tracking, and planning modules.
-                
-              </p>
-
-
-       
-            </td>
-          </tr>
-
-        </tbody></table>
-
-        <br>
-
-        <hr class="hr-edge-weak">
-        <!-- ======= Major Courses Section ======= -->
-
-        <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <br>
-          <heading style="padding:20px ;">Major Courses</heading>
-          <br>
-          <br>
-
-          <tr>
-            <td style="padding:20px;width:20%;vertical-align:middle">
-              <h3 style="margin:-20px 0 10px 0px;">Control:</h3>
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/control.jpg" class="hoverZoomLink">
-
-            </td>
-            <td style="padding:0px;width:80%;vertical-align:middle">
-              
-              Berkeley EE291E: Hybrid System and Intelligent Control (Prof. S. Shankar Sastry)</br>
-              Berkeley ME232: Advanced Control Systems (Prof. Kameshwar Poolla)</br>
-              Berkeley EE220C: State Estimation and Optimal Control (Prof. Mark Mueller)</br>
-              Berkeley EE128: Feedback Control System (Prof. Ronald Fearing)</br>
-              
-            </td>
-          </tr>
-
-          <tr >
-            <td style="padding:20px;width:20%;vertical-align:middle">
-              <h3 style="margin:-25px 0 10px 0px;">Robotics:</h3>
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/robot.jpg" class="hoverZoomLink">
-
-            </td>
-            <td style="padding:0px;width:80%;vertical-align:middle">
-              
-              Berkeley EECS106B: Robotic Manipulation and Interaction (Prof. Ruzena Bajcsy, Prof. S. Shankar Sastry)</br>
-              Berkeley ME102B: Mechatronics Design (Prof. Hannah Stuart)</br>
-              HIT AUTO2004: Design and Practice of Robotic System</br>    
-              
-            </td>
-          </tr>
-          <tr >
-            <td style="padding:20px;width:21%;vertical-align:middle">
-              <h3 style="margin:-25px 0 10px 0px;">AI & ML:</h3>
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/ai.jpg" class="hoverZoomLink">
-
-            </td>
-            <td style="padding:0px;width:80%;vertical-align:middle">
-              NUS CS6216: Graph Machine Learning (Prof. Xavier Bresson)</br>
-              NUS CS5340: Probabilistic Graphical Models (Prof. Harold Soh)</br>
-              Berkeley CS294: Geometry and Learning for 3D Vision (Prof. Yi Ma)</br>
-              HIT AUTO2012: Introduction to Machine Learning  
-              
-            </td>
-          </tr>
-          <tr >
-            <td style="padding:20px;width:20%;vertical-align:middle">
-              <h3 style="margin:-25px 0 10px 0px;">Theoretical:</h3>
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/Theoretical.jpg" class="hoverZoomLink">
-
-            </td>
-            <td style="padding:0px;width:80%;vertical-align:middle">
-              Berkeley E231: Mathematical Methods in Eng. (Prof. Andrew Packard, Prof. Murat Arcak, Prof. Mark Mueller)</br>
-              HIT MATH1009: Advanced Linear Algebra I, II (张贤科)</br>
-              HIT MATH1010: Mathematical Analysis I, II, III (严质彬))</br>
-              HIT EMEC1002: Theoretical Mechanics</br>
-              
-            </td>
-          </tr>
-          
-
-        </tbody></table>
-
-        <br>
-
-        <hr class="hr-edge-weak"> -->
-
-
-        <!-- ======= Academic Service Section ======= -->
-        <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading> Academic Service</heading>
-
-            <h3 style="margin:15px 0 5px 0px;">Journal Reviewer:</h3>
-
-            IEEE Robotics and Automation Letters (RA-L), 2022, 2023</br>
-            IEEE Transactions on Robotics (T-RO), 2021</br>
-            Biomimetic Intelligence and Robotics (BIROB), 2021</br>
-
-            <h3 style="margin:15px 0 5px 0px;">Conference Reviewer:</h3>
-            IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2022</br>
-            IEEE International Conference on Robotics and Automation (ICRA), 2022, 2023</br>
-            IEEE International Conference on Robotics and Biomimetics (ROBIO), 2021</br>
-            
-            <h3 style="margin:15px 0 5px 0px;">Undergraduate Research Mentor:</h3>
-            Quadruped Guidance Robot, Tsinghua University, 2021.9 – 2022.3</br>
-            Plane-Fitting based Uneven Terrain Navigation Framework, Tsinghua University, 2021.9 – 2022.3</br>
-
-            
-          </tr>
-
-
-        </tbody></table>
-
-        <br>
-
-        <hr class="hr-edge-weak"> -->
-
-        <!-- ======= Misc Section ======= -->
-        <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading> Misc</heading>
-
-            <h3 style="margin:15px 0 5px 0px;">Erdös number:</h3>
-            My Erdos number is 4</br>
-            Anxing Xiao -> Koushil Sreenath -> S. Shankar Sastry -> Béla Bollobás -> Paul Erdős
-
-            <h3 style="margin:15px 0 5px 0px;">Memberships:</h3>
-            IEEE Student Member, IEEE Robotics and Automation Society Member
-
-          </tr>
-
-        </tbody></table> -->
-
-        
-        
-        
-
-        <br>
-        <br>
-        <br>
-
-
-        <hr class="hr-edge-weak">
-
-
-        <!-- ======= Credit Section ======= -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-
-            <td style="padding:0px">
-              <!-- <br> -->
-
-
-              <p style="text-align:left;font-size:14px;">
-                Modified version of template from <a style="font-size:14px ;" href="https://jonbarron.info/">here</a> 
-                <span style="float:right;">
-                  Last updated: 23 October 2024
-                </span>
-              </p>
-
-              
-            </td>
-            <!-- <td style="padding:0px">
-              <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=2595ee&w=300&t=tt&d=SbX-eneKVZPoTFHMPxBZeG6kJ1lLUI1JJsAsiuBoZWQ&co=ffffff&ct=808080&cmo=3acc3a&cmn=ff5353"></script>
-            </td> -->
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </table>
+            <div class="pub-venue-row">
+              <span class="venue-badge">IEEE RA-L 2025</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2409.18084" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://doi.org/10.1109/LRA.2025.3595038" target="_blank" rel="noopener">DOI</a>
+                <a href="https://www.youtube.com/watch?v=mqkMAY0yAAk" target="_blank" rel="noopener">Video</a>
+              </span>
+            </div>
+            <p class="pub-desc">
+              A group-based social navigation framework that combines real-time RGB–LiDAR pedestrian tracking with zero-shot visual prompting of Large Multimodal Models, enabling mobile robots to perceive and respect human social groups.
+            </p>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div class="media-thumb contain">
+            <img src="images/causalnav.png" alt="CausalNav overall workflow">
+          </div>
+          <div>
+            <h3 class="pub-title">CausalNav: A Long-term Embodied Navigation System for Autonomous Mobile Robots in Dynamic Outdoor Scenarios</h3>
+            <p class="pub-authors">
+              Hongbo Duan, <strong>Shangyi Luo</strong>, Zhiyuan Deng, Yanbo Chen, Yuanhao Chiang, Yi Liu, Fangming Liu, Xueqian Wang
+            </p>
+            <div class="pub-venue-row">
+              <span class="venue-badge">IEEE RA-L 2026</span>
+              <span class="pub-links">
+                <a href="https://arxiv.org/abs/2601.01872" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://doi.org/10.1109/LRA.2026.3653283" target="_blank" rel="noopener">DOI</a>
+              </span>
+            </div>
+            <p class="pub-desc">
+              A hierarchical LLM-constructed embodied scene graph framework with retrieval-augmented grounding and rolling temporal updates for long-term open-vocabulary navigation in dynamic outdoor environments.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Academic Service & Education -->
+    <section id="service-education" class="section">
+      <div class="two-col">
+        <div class="info-box">
+          <h3>Academic Service</h3>
+          <ul class="service-list">
+            <li>
+              <strong>Journal Reviewer</strong><br>
+              <em>IEEE Transactions on Automation Science and Engineering (T-ASE)</em>
+            </li>
+            <li>
+              <strong>Conference Reviewer</strong><br>
+              <em>IEEE International Conference on Robotics and Automation (ICRA)</em>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="edu-school">National University of Singapore (NUS)</div>
+            <div class="edu-deg">Master of Computing (General Track)</div>
+            <div class="edu-date">Aug 2025 – Jan 2027 · Singapore</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-school">Harbin Institute of Technology, Shenzhen (HITSZ)</div>
+            <div class="edu-deg">B.E. in Automation · CGPA 86.33/100 · First-Class Scholarship</div>
+            <div class="edu-date">Sep 2021 – Jun 2025 · Shenzhen, China</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Earlier Engineering Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Earlier Robotics Engineering</h2>
+      </div>
+      <div class="media-list">
+        <article class="media-card has-gif">
+          <div class="media-thumb">
+            <img class="static-img" src="images/robomaster.jpg" alt="RoboMaster Infantry Robot">
+            <img class="hover-gif" src="images/robomaster.gif" alt="RoboMaster Infantry Robot demo" loading="lazy">
+            <span class="gif-hint">GIF</span>
+          </div>
+          <div>
+            <h3 class="pub-title">RoboMaster Infantry Robot Design &amp; Optimization</h3>
+            <div class="pub-venue-row">
+              <span class="venue-badge neutral">RoboMaster 2022–2023</span>
+            </div>
+            <p class="pub-desc">
+              Designed modular gimbal, chassis, wheel, and firing assemblies with weight reduction and impact durability optimization; mentored junior team members through rapid competition iterations.
+            </p>
+          </div>
+        </article>
+
+        <article class="media-card has-gif">
+          <div class="media-thumb">
+            <img class="static-img" src="images/cadc.jpg" alt="CADC Drone">
+            <img class="hover-gif" src="images/cadc.gif" alt="CADC Drone flight demo" loading="lazy">
+            <span class="gif-hint">GIF</span>
+          </div>
+          <div>
+            <h3 class="pub-title">CADC Drone Power System &amp; Payload Design</h3>
+            <div class="pub-venue-row">
+              <span class="venue-badge neutral">China University Aircraft Design Competition</span>
+            </div>
+            <p class="pub-desc">
+              Matched motor-propeller-battery propulsion systems, engineered a reliable payload release bay, and conducted iterative flight tests to refine stability and endurance.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Shangyi Luo</span>
+      <span>Last updated Dec 2026</span>
+    </footer>
+  </main>
+
+  <dialog id="wechat-modal" class="qr-modal" aria-label="WeChat QR Code">
+    <div class="qr-modal-inner">
+      <div class="qr-modal-head">
+        <span class="qr-modal-title">WeChat</span>
+        <button type="button" class="qr-close" id="wechat-close" aria-label="Close">&times;</button>
+      </div>
+      <img class="qr-img" src="images/wechat-qr.png" alt="WeChat QR code for Shangyi Luo (Rossi)">
+      <p class="qr-caption">Scan to connect on WeChat</p>
+    </div>
+  </dialog>
+
+  <script>
+    (() => {
+      const btn = document.getElementById('wechat-btn');
+      const modal = document.getElementById('wechat-modal');
+      const closeBtn = document.getElementById('wechat-close');
+      if (!btn || !modal) return;
+      btn.addEventListener('click', () => modal.showModal());
+      closeBtn.addEventListener('click', () => modal.close());
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();
+      });
+    })();
+  </script>
 </body>
-
 </html>
